@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; }
+.container { width: 500px; margin: 20px auto; background: #fff; padding: 20px; border-radius: 5px; }
+h2, h3 { text-align: center; }
+input, textarea, button { width: 100%; margin: 5px 0; padding: 10px; }
+button { cursor: pointer; background: #007BFF; color: #fff; border: none; border-radius: 5px; }
+button:hover { background: #0056b3; }
+.error { color: red; text-align: center; }
+.post { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; border-radius: 5px; background: #fafafa; }
+.post img { display: block; margin: 10px 0; }
